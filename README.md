@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="assets/banner.gif" alt="AccessLens — 1st Place, Minds & Machines: AI in Education Hackathon 2026. A real-time lecture companion by Team Mind-Stone." width="100%" />
-
 <br />
 
 <img src="assets/utah-sci.png" alt="University of Utah — Scientific Computing & Imaging Institute" width="210" />
